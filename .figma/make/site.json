@@ -1,0 +1,11 @@
+{
+  "title": "GlucoWear — Signal Intelligence Prototype",
+  "description": "Explore a student-friendly dashboard for simulated wearable sweat-sensor signals, with tools to review data quality, patterns, alerts, and illustrative forecasts.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": true,
+    "ignoreReducedMotion": false
+  }
+}
